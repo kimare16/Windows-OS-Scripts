@@ -47,7 +47,7 @@ function Write-Log {
     }
 
     # Log file setup
-    $LogDir = "D:\ptp-automation\logs\"
+    $LogDir = "$env:TEMP\logs\"
     $runId = if ($env:GITHUB_RUN_ID) { $env:GITHUB_RUN_ID } else { $logTimestamp }
     $logFileName = "$Source-Logs_run-$runId.json"
     $LogFile = Join-Path -Path $LogDir -ChildPath $logFileName
