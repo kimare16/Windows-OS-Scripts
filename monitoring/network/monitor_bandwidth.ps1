@@ -1,7 +1,7 @@
 # Parameters
 $endpoint = "10.10.10.2"  # Endpoint of the remote data center (replace with actual IP or hostname)
 $iperfPath = "C:\iperf\iperf3.exe"  # Path to iperf executable
-$sourceFilePath = "\\DataCenter1\SharedFolder\testfile.txt"  # SMB path of the file to download
+$sourceFilePath = "\\server\share\testfile.txt"  # SMB path of the file to download
 $destinationFilePath = "C:\Temp\testfile.txt"  # Local destination to store the file
 $thresholdMbps = 50  # Bandwidth threshold in Mbps
 $fileTransferThresholdSeconds = 10  # File transfer threshold in seconds
